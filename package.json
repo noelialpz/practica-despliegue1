@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "nodemon src/index.js",
-    "_comentario": "ejecuta nodemon"
+    "start": "node src/index.js"
   },
   "keywords": [],
   "author": "",
